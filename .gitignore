@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.env
+logs/
+data/raw/*.json
+data/processed/*.parquet
+data/plots/*.png
